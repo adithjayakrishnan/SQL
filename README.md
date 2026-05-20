@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Customer Insight & Strategic Retention Analysis
 
 A production-grade, end-to-end analytics pipeline built to transform 3,900 raw customer transaction records (18 columns) into bias-free, executive-ready strategic intelligence. The pipeline covers data sanitization, advanced feature engineering with demographic de-biasing, dynamic scorecard generation, SQLite-based multi-dimensional querying, and a clean two-table master deliverable system.
@@ -253,3 +254,6 @@ All queries run against an in-memory SQLite instance loaded with the fully-engin
 - **SQLite** (in-memory via `sqlite3`) — analytical query layer
 - **SQL** — CTEs, window functions (`NTILE`), conditional aggregations
 - **CSV** — scorecard persistence for Power BI / Tableau ingestion
+=======
+# SQL_SummerProject
+>>>>>>> 839f71c84f8c1c92ec75684827010be0333e89c9
