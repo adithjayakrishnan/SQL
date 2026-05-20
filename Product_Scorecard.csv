@@ -1,0 +1,26 @@
+Category,Item Purchased,Total_Volume,Avg_Rating,Worst_Size,Worst_Size_Rating,Size_Risk_Flag,Peak_Season,Peak_Season_Share_%,Urgency_Ratio_%,Zombie_Anomaly_Flag
+accessories,backpack,143,3.75,M,3.71,1,Summer,31.47,54.55,0
+accessories,belt,161,3.72,L,3.56,1,Fall,25.47,49.69,0
+accessories,gloves,140,3.78,S,3.69,1,Spring,30.0,53.57,0
+accessories,handbag,153,3.78,S,3.67,1,Fall,31.37,50.98,0
+accessories,hat,154,3.78,L,3.67,1,Fall,32.47,52.6,0
+accessories,jewelry,171,3.74,L,3.53,1,Summer,27.49,47.95,0
+accessories,scarf,157,3.66,L,3.51,1,Summer,27.39,45.86,0
+accessories,sunglasses,161,3.7,M,3.56,1,Winter,32.3,45.96,0
+clothing,blouse,171,3.64,M,3.58,1,Spring,26.9,49.12,0
+clothing,dress,166,3.7,M,3.64,1,Summer,28.31,51.81,0
+clothing,hoodie,151,3.67,L,3.58,1,Winter,31.79,51.66,0
+clothing,jeans,124,3.65,M,3.43,1,Fall,25.81,49.19,0
+clothing,pants,171,3.66,M,3.53,1,Winter,29.82,52.63,0
+clothing,shirt,169,3.6,L,3.46,1,Winter,29.59,46.15,0
+clothing,shorts,157,3.67,S,3.53,1,Spring,29.94,49.04,0
+clothing,skirt,158,3.76,XL,3.67,1,Fall,29.11,39.87,0
+clothing,socks,159,3.73,XL,3.51,1,Fall,26.42,52.83,0
+clothing,sweater,164,3.69,M,3.57,1,Spring,31.71,57.32,0
+clothing,t-shirt,147,3.73,M,3.56,1,Winter,27.21,46.94,0
+footwear,boots,144,3.79,L,3.7,1,Spring,27.78,46.53,0
+footwear,sandals,160,3.82,L,3.75,1,Fall,27.5,51.88,0
+footwear,shoes,150,3.67,M,3.57,1,Summer,30.67,42.0,0
+footwear,sneakers,145,3.76,M,3.56,1,Spring,26.9,45.52,0
+outerwear,coat,161,3.68,XL,3.59,1,Spring,28.57,51.55,0
+outerwear,jacket,163,3.76,L,3.71,1,Fall,33.13,46.01,0
