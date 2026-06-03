@@ -1,0 +1,9 @@
+Metric,Model_A_Value,Model_B_Value
+Top Decile Avg LTV,2443.32,2655.05
+Top Decile Avg Annual_Spend,2527.91,1065.9
+Top Decile Avg Review Rating,4.03,4.04
+Top Decile Promo Dependency %,8.72,0.0
+Top Decile Organic Buyer %,91.28,100.0
+Gini of Annual_Spend (Top Decile),0.2659,0.5549
+Spearman Correlation (A vs B),0.6907,0.6907
+WINNER,Model B (Behavioral),Model B (Behavioral)

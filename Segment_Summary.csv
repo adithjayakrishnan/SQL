@@ -1,0 +1,7 @@
+Customer_Segment,Count,Avg_Annual_Spend,Avg_LTV,Avg_Loyalty_Score,Avg_Review_Rating,Promo_Dependency_Pct,Organic_Pct,Avg_Purchase_Velocity,Pct_of_Total
+VIP Loyalist,299,2716.52,2220.24,80.47,3.9,0.0,100.0,4.57,7.7
+Rising Star,547,585.76,1706.16,71.06,3.81,36.0,64.0,8.9,14.0
+Stable Core,1794,824.18,1651.21,64.82,3.65,24.9,75.1,1.0,46.0
+High-Value At-Risk,415,2703.87,1648.28,50.53,3.66,100.0,0.0,2.35,10.6
+Underserved Potential,227,87.7,1509.84,70.4,4.36,0.0,100.0,0.91,5.8
+Promo-Dependent,618,483.16,899.48,38.81,3.53,100.0,0.0,0.88,15.8

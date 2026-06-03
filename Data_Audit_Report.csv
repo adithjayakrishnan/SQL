@@ -1,0 +1,3 @@
+Check,Column,Issue_Count,Action
+Exact Duplicate Rows,ALL,0,Flagged (no removal — rows may represent repeat purchases)
+IQR Outliers,Review Rating,37,"Retained — no capping (range [1.1, 6.4])"
