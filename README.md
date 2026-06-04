@@ -202,6 +202,84 @@ Generational cohort metrics: retention propensity, silent discount ratio, organi
 
 ---
 
+## ⚙️ Quick Start & Execution Guide
+
+### 1. Prerequisites & Environment Setup
+The pipeline is built on Python 3 and requires standard data analysis libraries. Ensure you have the following packages installed:
+```bash
+pip install pandas numpy scipy
+```
+
+### 2. Execution Flow
+Below is the structural flow of the analytics pipeline:
+```text
+[Raw Dataset.csv] ──> [Data Audit & Quality Checks]
+                             │
+                             ▼
+                 [Advanced Feature Engineering] ──> (Produces 39 Features / 57 Total Columns)
+                             │
+                             ▼
+                 [Dual Loyalty Model Scoring] ──> (Spearman Rank Correlation Lift Test)
+                             │
+                             ▼
+                 [Rule-based Segmentation] ──> (VIP, Rising Star, Stable Core, etc.)
+                             │
+                             ├─> Save CSV Deliverables:
+                             │   ├── Engineered_Dataset.csv
+                             │   ├── Loyalty_Model_Comparison.csv
+                             │   ├── Segment_Summary.csv
+                             │   └── Data_Audit_Report.csv
+                             │
+                             ▼
+                 [SQLite In-Memory Database] ──> [Strategic SQL Query Layer (Q0–Q10)]
+```
+
+### 3. Running the Pipeline
+Run the enhanced production pipeline script to execute the data audit, advanced feature engineering, loyalty model selection, and save the segment & comparative deliverables:
+```bash
+python enhanced_pipeline.py
+```
+
+To run the original pipeline and output the specific SQL query results (Q0–Q3) to the `SQL_Results/` directory:
+```bash
+python run_pipeline.py
+```
+
+### 4. Running the Jupyter Notebook
+For interactive analysis, visualisations, and inline execution of the SQL analytics layer, you can run the Jupyter Notebook:
+1. (Optional) Patch the notebook for CP1252-safe configurations on Windows systems:
+   ```bash
+   python patch_notebook.py
+   ```
+2. Open and run all cells in [Final_Data_Pipeline.ipynb](file:///Users/aniketmandal06/Desktop/SQL/Final_Data_Pipeline.ipynb).
+
+### 5. Querying the SQL Analytical Layer
+The [Enhanced_Query_Layer.sql](file:///Users/aniketmandal06/Desktop/SQL/Enhanced_Query_Layer.sql) file contains 11 comprehensive SQL queries (Q0 to Q10) designed for SQLite. You can execute these against the generated `Engineered_Dataset.csv` using any database viewer (e.g., DBeaver, SQLite Studio) or programmatically via Python:
+
+```python
+import sqlite3
+import pandas as pd
+
+# Load engineered data
+df = pd.read_csv("Engineered_Dataset.csv")
+
+# Create SQLite database
+conn = sqlite3.connect(":memory:")
+df.to_sql("master_data", conn, index=False, if_exists="replace")
+
+# Example: Run Query 1 (High-Value vs Low-Value Profile)
+query_q1 = """
+SELECT Value_Segment, COUNT(*) as Count, ROUND(AVG(True_Lifetime_Value), 2) as Avg_LTV
+FROM master_data
+GROUP BY Value_Segment;
+"""
+print(pd.read_sql_query(query_q1, conn))
+conn.close()
+```
+
+---
+
+
 ## 🔑 Key Findings
 
 1. **No Organic Fortress**: Every US state shows >23% promotional dependency — the brand is systematically training customers to expect discounts
